@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/FleekTest/main/myhotstar.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "myhotstar",
+    "internalName": "myhotstar",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "hotstar testing",
+    "repositoryUrl": "https://github.com/Fleek23/FleekTest",
+    "language": "hi",
+    "apiVersion": 1,
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileSize": 138754,
+    "fileHash": "sha256-a9bf148b04385e85a8d8fe71e57f9ba30a178c8a26ac72c11b801cab43f1d728"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/FleekTest/main/myairtel.cs3",
+    "status": 1,
+    "version": 1,
+    "name": "myairtel",
+    "internalName": "myairtel",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "AirtelXtreme testing",
+    "repositoryUrl": "https://github.com/Fleek23/FleekTest",
+    "language": "hi",
+    "apiVersion": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Live"
+    ],
+    "fileSize": 119373,
+    "fileHash": "sha256-cad3ad9f20fdf4ab0098ccbf5d5973cf261544bd670c1ea06c6a32acef5cc8eb"
+  }
+]
