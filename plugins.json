@@ -40,5 +40,26 @@
     ],
     "fileSize": 119373,
     "fileHash": "sha256-cad3ad9f20fdf4ab0098ccbf5d5973cf261544bd670c1ea06c6a32acef5cc8eb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Fleek23/FleekTest/main/myvzy.cs3",
+    "status": 1,
+    "version": 11,
+    "name": "myvzy",
+    "internalName": "myvzy",
+    "authors": [
+      "Fleek"
+    ],
+    "description": "vzy testing",
+    "repositoryUrl": "https://github.com/Fleek23/FleekTest",
+    "language": "hi",
+    "apiVersion": 1,
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "fileSize": 154746,
+    "fileHash": "sha256-265e8debfbb0de560a35b7df02031b4c54ad8b2a42633ca9f82370a72450daa8"
   }
 ]

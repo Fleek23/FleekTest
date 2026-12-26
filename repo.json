@@ -1,6 +1,6 @@
 {
   "name": "FleekTest",
-  "description": "hotstar and AirtelXtreme testing",
+  "description": "hotstar, AirtelXtreme and vzy testing",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/Fleek23/FleekTest/main/plugins.json"
